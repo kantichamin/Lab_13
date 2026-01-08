@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME: Kanticha chaichana
+# STUDENT ID: 680610653
